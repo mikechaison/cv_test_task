@@ -1,0 +1,4 @@
+Dataset,Range,Detection rate,Precision,False alarms / min,Time to first det (s),mAP@0.5,mAP@0.5:0.95
+eval_data (conf=0.3),0-200 m,0.5509,0.7003,56.8,0.0,0.5303,0.32
+train_A (conf=0.1),0-200 m,0.0363,0.427,16.77,4.5,0.0274,0.0046
+train_A (conf=0.1),200-400 m,0.0567,0.2077,258.75,0.083333,0.0301,0.0112
